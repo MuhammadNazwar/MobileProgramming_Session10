@@ -81,18 +81,15 @@ Dalam aplikasi ini, pengguna dapat mencari informasi cuaca berdasarkan nama kota
 
 ## 7. Dokumentasi dan Demo
 ### A. Kota ditemukan ###
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/829ad102-dd49-4fb7-b0e7-0e925a555ec8" />
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/87d399c4-c7a3-436b-98be-d59e61df4b97" />
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/86b02125-82f1-4cd1-bd5c-51ee44b46b7a" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/829ad102-dd49-4fb7-b0e7-0e925a555ec8" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/87d399c4-c7a3-436b-98be-d59e61df4b97" />
 
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/6b0b34de-4bd8-4bc1-a09d-258ef3df16e8" />
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/a8c8c68c-7f2c-414a-8d1c-aec1324805b5" />
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/05de6cb0-4302-4d89-8818-dbf18c656070" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/6b0b34de-4bd8-4bc1-a09d-258ef3df16e8" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/05de6cb0-4302-4d89-8818-dbf18c656070" />
 
 ### B. Kota tidak ditemukan ###
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/d55c60a8-0432-45a8-abb6-c75e12110186" />
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/eb3a8916-e31b-4cda-ba73-7f9ec3b78941" />
-<img width="300" height="778" alt="image" src="https://github.com/user-attachments/assets/53c13a89-fa8b-46d1-9045-4fb8c919a44a" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/d55c60a8-0432-45a8-abb6-c75e12110186" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/eb3a8916-e31b-4cda-ba73-7f9ec3b78941" />
 
 ---
 
