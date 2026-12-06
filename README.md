@@ -81,13 +81,13 @@ Dalam aplikasi ini, pengguna dapat mencari informasi cuaca berdasarkan nama kota
 
 ## 7. Dokumentasi dan Demo
 
-<img width="220" height="778" alt="image" src="https://github.com/user-attachments/assets/829ad102-dd49-4fb7-b0e7-0e925a555ec8" />
-<img width="220" height="778" alt="image" src="https://github.com/user-attachments/assets/f29ca5fb-2e0c-4aa1-a738-9e0563592552" />
-<img width="220" height="778" alt="image" src="https://github.com/user-attachments/assets/86b02125-82f1-4cd1-bd5c-51ee44b46b7a" />
+<img width="250" height="778" alt="image" src="https://github.com/user-attachments/assets/829ad102-dd49-4fb7-b0e7-0e925a555ec8" />
+<img width="250" height="778" alt="image" src="https://github.com/user-attachments/assets/f29ca5fb-2e0c-4aa1-a738-9e0563592552" />
+<img width="250" height="778" alt="image" src="https://github.com/user-attachments/assets/86b02125-82f1-4cd1-bd5c-51ee44b46b7a" />
 
-<img width="220" height="778" alt="image" src="https://github.com/user-attachments/assets/6b0b34de-4bd8-4bc1-a09d-258ef3df16e8" />
-<img width="220" height="778" alt="image" src="https://github.com/user-attachments/assets/a8c8c68c-7f2c-414a-8d1c-aec1324805b5" />
-<img width="220" height="778" alt="image" src="https://github.com/user-attachments/assets/05de6cb0-4302-4d89-8818-dbf18c656070" />
+<img width="250" height="778" alt="image" src="https://github.com/user-attachments/assets/6b0b34de-4bd8-4bc1-a09d-258ef3df16e8" />
+<img width="250" height="778" alt="image" src="https://github.com/user-attachments/assets/a8c8c68c-7f2c-414a-8d1c-aec1324805b5" />
+<img width="250" height="778" alt="image" src="https://github.com/user-attachments/assets/05de6cb0-4302-4d89-8818-dbf18c656070" />
 
 ---
 
